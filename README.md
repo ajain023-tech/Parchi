@@ -1,5 +1,7 @@
 # Parchi (पर्ची)
 
+**Live demo:** https://ajain023-tech.github.io/Parchi/
+
 Take a photo of a prescription or lab report and get it explained in simple Hindi or English: what each medicine is usually for, when to take it, and which results are outside the lab's printed range. It can read the answer aloud and print a daily chart.
 
 Made by team AY1213 (Anushka Jain, Yug Thakral, JIIT Noida) for **Hacknexus**, healthcare domain. Started on 31 December 2026, during the submission round.
