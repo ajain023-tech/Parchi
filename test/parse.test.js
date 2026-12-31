@@ -72,6 +72,7 @@ test("a range alone is unclear, never a value", () => {
   assert.equal(lab("Cholesterol < 200").unclear, true);
   assert.equal(lab("LIPID PROFILE - CHOLESTEROL"), null);
 });
+test("HbAlc, a common misreading of HbA1c, is understood", () => assert.equal(lab("HbAlc 7.4 % 4.0 - 5.6").status, "high"));
 test("edges of the range are inside it", () => { assert.equal(lab("TSH 4.5 uIU/mL 0.4 - 4.5").status, "ok"); });
 test("critical flag printed by the lab is passed on", () => assert.equal(lab("Potassium 6.8 critical mmol/L 3.5 - 5.1").urgent, true));
 test("headings are skipped", () => assert.equal(parseLabs("COMPLETE BLOOD COUNT\nName: Test Patient\nAge 42").length, 0));

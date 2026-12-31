@@ -1,7 +1,7 @@
 // What each test looks at. No normal ranges here on purpose: labs differ, so only the range printed on the report is used.
 const T = (re, hi, en) => ({ re, hi, en });
 export const TESTS = [
-  T(/\b(?:hba1c|glycated h|glycosylated h|a1c)/i, "पिछले लगभग 3 महीने की औसत शुगर", "average blood sugar over about 3 months"),
+  T(/\b(?:hba[1l]c|glycated h|glycosylated h|a1c)/i, "पिछले लगभग 3 महीने की औसत शुगर", "average blood sugar over about 3 months"),
   T(/\b(?:mchc|mch|mcv|rdw)\b/i, "लाल रक्त कोशिकाओं का आकार और उनमें हीमोग्लोबिन", "the size of red blood cells and the haemoglobin in them"),
   T(/\b(?:ha?emoglobin|hb|hgb)\b/i, "खून में ऑक्सीजन ले जाने वाला हीमोग्लोबिन", "haemoglobin, which carries oxygen in the blood"),
   T(/\b(?:platelets?|plt)\b/i, "खून जमाने में मदद करने वाली प्लेटलेट", "platelets, which help blood clot"),
